@@ -1,0 +1,2 @@
+Criação do 'controller' de Clientes, onde é possível enviar o formulário para o banco de dados. Existe uma validação do 'request' que será enviado, alguns campos são obrigatórios nessa validação, caso o formulário seja apto para o envio, os dados serão registrados no banco, caso contrario, os dados permanecerão no formulário até que estejam de acordo com a validação.
+Criação do Model AppCliente, onde será registrados os dados do formulário que serão enviados ao banco.
